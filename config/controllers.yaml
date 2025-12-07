@@ -1,0 +1,8 @@
+joint_trajectory_controller:
+  type: joint_trajectory_controller/JointTrajectoryController
+  joints:
+    - joint1
+  command_interfaces:
+    - position
+  state_interfaces:
+    - position
